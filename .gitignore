@@ -1,0 +1,14 @@
+# Python environments
+.venv/
+.conda/
+
+# Python caches and builds
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Secrets
+.env
